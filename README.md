@@ -1,3 +1,5 @@
+
+
 # youtube-to-notebooklm
 
 Search YouTube, grab transcripts, push to NotebookLM, and generate podcasts, mind maps, quizzes — all from your terminal with natural language.
@@ -172,7 +174,7 @@ Agent: Translates subtitles, uploads, generates podcast → MP4 audio file
 |------|------|------|
 | [yt-dlp](https://github.com/yt-dlp/yt-dlp) | YouTube search, metadata, subtitles | Free |
 | [notebooklm-py](https://github.com/teng-lin/notebooklm-py) | NotebookLM CLI bridge | Free |
-| [markitdown](https://github.com/microsoft/markitdown) | Convert PDF/DOCX/PPTX to Markdown | Free |
+| [markitdown](https://github.com/microsoft/markitdown) | Convert PPTX/XLSX/EPUB to Markdown | Free |
 | [faster-whisper](https://github.com/SYSTRAN/faster-whisper) | High-accuracy speech-to-text | Free (local) |
 
 > [!TIP]
